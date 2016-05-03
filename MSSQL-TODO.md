@@ -20,3 +20,11 @@
 
 * [Upstream Issue](https://github.com/theory/sqitch/issues/149)
 * [Google Groups Discussion](https://groups.google.com/forum/#!topic/sqitch-users/RILseUAHRPY)
+
+Original abandoned fork:
+
+- https://github.com/brianmckeen/sqitch
+- PRs:
+  - https://github.com/brianmckeen/sqitch/pull/7
+  - https://github.com/brianmckeen/sqitch/pull/8
+- Wiki: https://github.com/brianmckeen/sqitch/wiki/MSSQL-TODO
