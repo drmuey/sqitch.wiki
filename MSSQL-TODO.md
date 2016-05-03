@@ -1,6 +1,7 @@
 ## MSSQL Fork TODOs:
 
 * [x] ~~Avoid sqlcmd.exe so it can be run on any system, not just Windows~~ 7dd7456 && 45f1452
+* [x] Cleanup some cruft via cleanup_crufty_files
 * [ ] Typical engine tests for mssql.pm
 * [ ] Any new Prereqs to dist
 * [x] ~~POD for new()’s _driver attr (or do we?)~~ we do, since its public dbd_driver() now
