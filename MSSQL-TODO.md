@@ -11,7 +11,7 @@
 * [x] ~~Determine if the `this being necessary seems like a bug, no?` comment is a thing or not.~~ in PR #7 22f643c
 * [x] ~~Address `# TODO: is this correct for all 3 $self->dbd_driver()?`~~ in PR #7 274f5f3
 * [x] ~~Address `# TODO: deal w/ case sensitivity in these checks e.g. it was given …`~~ in PR #7 e887237
-* [x] Should `provider()` and `integrated_security()` return a sane default (or die or ??) if its not configured (i.e. if `$self->sqitch->config->get()` returns nothing)
+* [x] ~~Should `provider()` and `integrated_security()` return a sane default (or die or ??) if its not configured (i.e. if `$self->sqitch->config->get()` returns nothing)~~
    * I can connect w/out provider so leave it as nothing
    * integrated_security depends on provider so leave it as nothing and have the logic use a proper default as needed
 
